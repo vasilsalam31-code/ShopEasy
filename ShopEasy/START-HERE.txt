@@ -1,0 +1,13 @@
+SHOPEASY - START HERE
+
+1. Install Docker Desktop and start it.
+2. Open PowerShell in this folder.
+3. Copy-Item .env.example .env
+4. Edit .env and replace all sample passwords and Docker Hub username.
+5. Run: docker compose up -d --build
+6. Open: http://localhost:8080
+
+Four services: frontend (React/Nginx), backend (Flask), db (MySQL), redis (Redis).
+See README.md for all commands, Trivy scanning, Docker Hub publishing and troubleshooting.
+
+The cart is a front-end demo only. Payment, accounts and order processing are not enabled.

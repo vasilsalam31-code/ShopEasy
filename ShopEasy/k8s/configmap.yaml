@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: shopeasy-config
+  namespace: shopeasy
+data:
+  DB_HOST: postgres
+  DB_PORT: "5432"
+  DB_NAME: shopeasy
+  REDIS_URL: redis://redis:6379/0
